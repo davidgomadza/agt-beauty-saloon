@@ -15,7 +15,7 @@ export default function Home() {
       <div className="container mx-auto p-4 sm:p-6 lg:p-8">
         <header className="text-center mb-12">
           <h1 className="font-headline text-4xl sm:text-5xl lg:text-6xl font-bold text-primary tracking-widest">
-            t G k8
+            AGT
           </h1>
           <p className="text-muted-foreground mt-2 text-lg sm:text-xl">
             The Future of Beauty

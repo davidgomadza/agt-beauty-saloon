@@ -2,10 +2,7 @@
 
 import { useState } from 'react';
 import { AgtVerifier } from '@/components/agt-verifier';
-import { FbpInterface } from '@/components/fbp-interface';
-import { DimensionalCalibrator } from '@/components/dimensional-calibrator';
-import { TreatmentsMenu } from '@/components/treatments-menu';
-import { Card, CardContent } from '@/components/ui/card';
+import { BeautyGate } from '@/components/beauty-gate';
 
 export default function Home() {
   const [isVerified, setIsVerified] = useState(false);
@@ -26,24 +23,10 @@ export default function Home() {
           <AgtVerifier onVerified={setIsVerified} />
         </section>
 
-        {isVerified ? (
-          <main className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <div className="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-8">
-              <FbpInterface />
-              <DimensionalCalibrator />
-            </div>
-            <div className="lg:col-span-3">
-              <TreatmentsMenu />
-            </div>
+        {isVerified && (
+          <main>
+            <BeautyGate />
           </main>
-        ) : (
-          <Card className="max-w-2xl mx-auto text-center">
-            <CardContent className="p-8">
-              <p className="text-muted-foreground">
-                Please verify your AGT balance to access the rejuvenation protocols.
-              </p>
-            </CardContent>
-          </Card>
         )}
       </div>
     </div>

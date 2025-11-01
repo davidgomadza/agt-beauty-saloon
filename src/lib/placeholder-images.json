@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "rejuvenation",
+      "description": "Standard Rejuvenation Treatment",
+      "imageUrl": "https://images.unsplash.com/photo-1627819098699-d8ae75db1112?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMGxpZ2h0fGVufDB8fHx8MTc2MTk1NTg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract light"
+    },
+    {
+      "id": "menopause-reversal",
+      "description": "Menopause Reversal Protocol",
+      "imageUrl": "https://images.unsplash.com/photo-1633167606207-d840b5070fc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkbmElMjBzdHJhbmR8ZW58MHx8fHwxNzYxOTg4MDY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dna strand"
+    },
+    {
+      "id": "life-extension",
+      "description": "Life Extension Protocol",
+      "imageUrl": "https://images.unsplash.com/photo-1551495490-9e334ad2ebe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2FsYXh5JTIwc3BhY2V8ZW58MHx8fHwxNzYyMDAyMDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "galaxy space"
+    },
+    {
+      "id": "premium-ascension",
+      "description": "Premium Ascension",
+      "imageUrl": "https://images.unsplash.com/photo-1615694856537-03f7115dc1fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bG90dXMlMjBmbG93ZXJ8ZW58MHx8fHwxNzYyMDExODU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lotus flower"
+    }
+  ]
 }
